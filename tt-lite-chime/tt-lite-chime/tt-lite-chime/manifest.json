@@ -1,9 +1,0 @@
-{
-    "display_name": "TT 极简提示音",
-    "loading_order": 20,
-    "requires": [],
-    "optional": [],
-    "js": "index.js",
-    "author": "凛 & Gemini 4 neon",
-    "version": "1.0.0"
-}
